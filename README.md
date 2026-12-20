@@ -12,7 +12,7 @@ Offline-first · Privacy-respecting · Installable on phone & desktop
 
 ## 🧰 Featured tools
 
-Five focused Progressive Web Apps. Each one works fully on your device — no accounts, no tracking, no server. Install them from the browser and they keep working offline.
+Five focused Progressive Web Apps. Each one works fully on your device — no accounts, no tracking, no server. Install them from the browser and they keep working offline. Every tool is bilingual: **English / فارسی** with full right-to-left support.
 
 | Tool | What it does | Why it exists |
 | --- | --- | --- |
@@ -39,5 +39,34 @@ Five focused Progressive Web Apps. Each one works fully on your device — no ac
 <div align="center">
 
 *Small tools, real problems, your device.*
+
+</div>
+
+---
+
+<div dir="rtl" lang="fa">
+
+## سلام، من کوروشم 👋
+
+### ابزارهای کوچک و دقیقی می‌سازم که یک مسئلهٔ واقعی را خوب حل می‌کنند.
+
+آفلاین‌محور · حریم‌خصوصی‌محترم · قابل نصب روی موبایل و دسکتاپ
+
+هر پنج ابزار دوزبانه‌اند: **فارسی / English** با پشتیبانی کامل راست‌چین. همه روی دستگاه خودتان کار می‌کنند؛ بدون حساب کاربری، بدون ردیابی و بدون سرور.
+
+| ابزار | کارش چیست؟ |
+| --- | --- |
+| 🛡️ **[DocShield](https://github.com/CWRK43/docshield)** | پوشاندن برگشت‌ناپذیر بخش‌های حساس تصویر سند، حذف متادیتا و فشرده‌سازی دقیق زیر سقف حجم دلخواه |
+| 🏷️ **[PriceMemory](https://github.com/CWRK43/pricememory)** | حافظهٔ قیمت خریدها، مقایسهٔ قیمت واحد، هشدار کوچک‌شدن بسته و تورم سبد شخصی |
+| 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | صف انقضای FEFO برای مغازه‌های کوچک، ارزش در معرض ضایعات و برچسب قابل چاپ |
+| 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | زمان‌بندی داروی خانواده با حالت بیمار درشت‌خط، شمارش موجودی و گزارش قابل چاپ پزشک |
+| 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | تعمیر متن راست‌چین خراب، تایپ با صفحه‌کلید اشتباه و فینگلیش، با نمای diff |
+
+- **یک مسئله، حل درست.** بدون اپ‌های شلوغ همه‌کاره.
+- **آفلاین‌محور.** داده روی دستگاه خودتان می‌ماند.
+- **محدودیت صادقانه.** هر ابزار می‌گوید چه کاری را انجام نمی‌دهد.
+- **بدون الگوی فریبنده.** بدون حساب، تبلیغ و ردیابی.
+
+*ابزارهای کوچک، مسئله‌های واقعی، دستگاه خودتان.*
 
 </div>
