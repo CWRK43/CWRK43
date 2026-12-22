@@ -12,7 +12,7 @@ Offline-first · Privacy-respecting · Installable on phone & desktop
 
 ## 🧰 Featured tools
 
-Five focused Progressive Web Apps. Each one works fully on your device — no accounts, no tracking, no server. Install them from the browser and they keep working offline. Every tool is bilingual: **English / فارسی** with full right-to-left support.
+Six focused Progressive Web Apps. No accounts, no tracking, no server of mine. Install them from the browser; the app shells work offline. Every tool is bilingual: **English / فارسی** with full right-to-left support.
 
 | Tool | What it does | Why it exists |
 | --- | --- | --- |
@@ -21,6 +21,7 @@ Five focused Progressive Web Apps. Each one works fully on your device — no ac
 | 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | A FEFO expiry queue for small shops with value-at-risk totals and printable labels | Small shops lose money to expired stock, not to a lack of accounting software |
 | 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | Family medication schedules with a large-type patient mode, stock counting, and a printable doctor report | Caregivers need clarity; patients need one big, calm button |
 | 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | Repair broken RTL text from PDFs/OCR, wrong-keyboard-layout typing, and Finglish — with a diff view | Copy-pasted text shouldn't arrive broken |
+| 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | Investigation case graph, hashed evidence vault, transparent confidence scoring, and lawful public-source pivots (username, domain, email, local EXIF) | OSINT findings should be evidence with stated limits, not raw lists |
 
 ## 🧭 How I build
 
@@ -52,7 +53,7 @@ Five focused Progressive Web Apps. Each one works fully on your device — no ac
 
 آفلاین‌محور · حریم‌خصوصی‌محترم · قابل نصب روی موبایل و دسکتاپ
 
-هر پنج ابزار دوزبانه‌اند: **فارسی / English** با پشتیبانی کامل راست‌چین. همه روی دستگاه خودتان کار می‌کنند؛ بدون حساب کاربری، بدون ردیابی و بدون سرور.
+هر شش ابزار دوزبانه‌اند: **فارسی / English** با پشتیبانی کامل راست‌چین. بدون حساب کاربری، بدون ردیابی و بدون سرور من.
 
 | ابزار | کارش چیست؟ |
 | --- | --- |
@@ -61,6 +62,7 @@ Five focused Progressive Web Apps. Each one works fully on your device — no ac
 | 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | صف انقضای FEFO برای مغازه‌های کوچک، ارزش در معرض ضایعات و برچسب قابل چاپ |
 | 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | زمان‌بندی داروی خانواده با حالت بیمار درشت‌خط، شمارش موجودی و گزارش قابل چاپ پزشک |
 | 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | تعمیر متن راست‌چین خراب، تایپ با صفحه‌کلید اشتباه و فینگلیش، با نمای diff |
+| 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | گراف پرونده تحقیق، خزانه شواهد هش‌دار، امتیاز اطمینان شفاف و pivot قانونی منابع عمومی |
 
 - **یک مسئله، حل درست.** بدون اپ‌های شلوغ همه‌کاره.
 - **آفلاین‌محور.** داده روی دستگاه خودتان می‌ماند.
