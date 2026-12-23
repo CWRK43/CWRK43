@@ -22,6 +22,7 @@ Six focused Progressive Web Apps. No accounts, no tracking, no server of mine. I
 | 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | Family medication schedules with a large-type patient mode, stock counting, and a printable doctor report | Caregivers need clarity; patients need one big, calm button |
 | 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | Repair broken RTL text from PDFs/OCR, wrong-keyboard-layout typing, and Finglish — with a diff view | Copy-pasted text shouldn't arrive broken |
 | 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | Investigation case graph, hashed evidence vault, transparent confidence scoring, and lawful public-source pivots (username, domain, email, local EXIF) | OSINT findings should be evidence with stated limits, not raw lists |
+| 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | Fast local secret scanner in Rust: API keys, tokens and credentials in files and repos, masked output, JSON, CI-ready | A leaked key should be found by you before anyone else |
 
 ## 🧭 How I build
 
@@ -63,6 +64,7 @@ Six focused Progressive Web Apps. No accounts, no tracking, no server of mine. I
 | 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | زمان‌بندی داروی خانواده با حالت بیمار درشت‌خط، شمارش موجودی و گزارش قابل چاپ پزشک |
 | 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | تعمیر متن راست‌چین خراب، تایپ با صفحه‌کلید اشتباه و فینگلیش، با نمای diff |
 | 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | گراف پرونده تحقیق، خزانه شواهد هش‌دار، امتیاز اطمینان شفاف و pivot قانونی منابع عمومی |
+| 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | اسکنر محلی سریع راز با Rust: کلید API و توکن و اعتبارنامه در فایل و ریپو، خروجی ماسک‌شده و آماده CI |
 
 - **یک مسئله، حل درست.** بدون اپ‌های شلوغ همه‌کاره.
 - **آفلاین‌محور.** داده روی دستگاه خودتان می‌ماند.
