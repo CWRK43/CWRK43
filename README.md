@@ -1,76 +1,95 @@
 <div align="center">
 
-# Hi, I'm Kourosh 👋
+# Kourosh (CWRK43)
 
-### I build small, sharp tools that solve one real problem well.
+### Toolmaker — small, sharp, private tools that solve one real problem well.
 
-Offline-first · Privacy-respecting · Installable on phone & desktop
+**[🌐 Official website & plain-language guides](https://cwrk43.github.io/)**
+
+Local-first · Privacy-respecting · Bilingual English / فارسی · Tested before release
 
 </div>
 
 ---
 
-## 🧰 Featured tools
+## About
 
-Six focused Progressive Web Apps. No accounts, no tracking, no server of mine. Install them from the browser; the app shells work offline. Every tool is bilingual: **English / فارسی** with full right-to-left support.
+I build focused tools for everyday problems: document privacy, household prices,
+shop expiry dates, medication schedules, broken text, open-source investigation,
+and leaked secrets. Six are installable web apps that run on your device; one is
+a native Rust command-line tool. No accounts, no ads, no tracking — and every
+tool states its limits honestly.
 
-| Tool | What it does | Why it exists |
+👉 **Start here:** [cwrk43.github.io](https://cwrk43.github.io/) — pick a tool by
+the problem you have, open it, or read its step-by-step guide in English or Persian.
+
+## Tools
+
+| Tool | What it does | Try it |
 | --- | --- | --- |
-| 🛡️ **[DocShield](https://github.com/CWRK43/docshield)** | Irreversibly redact sensitive areas of a document image, strip metadata, and compress precisely under a size cap you choose | Sending an ID or document scan shouldn't mean leaking hidden data or fighting upload limits |
-| 🏷️ **[PriceMemory](https://github.com/CWRK43/pricememory)** | Remember what you actually paid, compare unit prices, get shrinkflation alerts, and track your own basket inflation | Shelf prices change quietly; your memory of them shouldn't have to |
-| 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | A FEFO expiry queue for small shops with value-at-risk totals and printable labels | Small shops lose money to expired stock, not to a lack of accounting software |
-| 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | Family medication schedules with a large-type patient mode, stock counting, and a printable doctor report | Caregivers need clarity; patients need one big, calm button |
-| 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | Repair broken RTL text from PDFs/OCR, wrong-keyboard-layout typing, and Finglish — with a diff view | Copy-pasted text shouldn't arrive broken |
-| 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | Investigation case graph, hashed evidence vault, transparent confidence scoring, and lawful public-source pivots (username, domain, email, local EXIF) | OSINT findings should be evidence with stated limits, not raw lists |
-| 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | Fast local secret scanner in Rust: API keys, tokens and credentials in files and repos, masked output, JSON, CI-ready | A leaked key should be found by you before anyone else |
+| 🛡️ **[DocShield](https://github.com/CWRK43/docshield)** | Irreversibly redact sensitive areas of a document image, strip metadata, compress precisely under a size cap | [Open](https://cwrk43.github.io/docshield/) |
+| 🏷️ **[PriceMemory](https://github.com/CWRK43/pricememory)** | Remember what you paid, compare unit prices, shrinkflation alerts, personal basket inflation | [Open](https://cwrk43.github.io/pricememory/) |
+| 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | FEFO expiry queue for small shops, value-at-risk totals, printable labels | [Open](https://cwrk43.github.io/expiryguard/) |
+| 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | Family medication schedules, large-type patient mode, stock counting, printable doctor report | [Open](https://cwrk43.github.io/dosemate/) |
+| 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | Repair broken RTL text, wrong-keyboard typing and Finglish, with a diff view | [Open](https://cwrk43.github.io/textmend/) |
+| 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | Investigation case graph, hashed evidence vault, transparent confidence scoring, lawful public-source pivots | [Open](https://cwrk43.github.io/osint-workbench/) |
+| 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | Fast local secret scanner in Rust — API keys, tokens, credentials; masked output, JSON, CI-ready | [Download](https://github.com/CWRK43/secretscan/releases) |
+| 🌐 **[CWRK43 Tools website](https://github.com/CWRK43/CWRK43.github.io)** | Official home of all tools with plain-language guides in English and Persian | [Visit](https://cwrk43.github.io/) |
 
-## 🧭 How I build
+## Skills
+
+`Rust` · `JavaScript` · `Progressive Web Apps` · `Service Workers` ·
+`OSINT tooling` · `Security tooling` · `Bilingual EN/FA with real RTL` ·
+`GitHub Actions` · `Offline-first design`
+
+## How I build
 
 - **One problem, solved properly.** No bloated all-in-one apps.
-- **Offline-first.** Your data stays on your device; if a tool works without a network, it should.
-- **Installable everywhere.** One codebase, phone and desktop, via the web platform.
-- **Honest limits.** Every tool states what it does *not* do.
-- **No dark patterns.** No accounts, no ads, no tracking in these tools.
+- **Local-first.** Your data stays on your device; tools work offline where possible.
+- **Tested and inspected.** Logic tests, hostile-input checks, and an honest defect pass before release.
+- **Honest limits.** Every tool says what it does *not* do.
+- **No dark patterns.** No accounts, no ads, no tracking.
 
-## 🛠️ Tech
+## Contact
 
-`JavaScript` · `HTML/CSS` · `Progressive Web Apps` · `Service Workers` · `Canvas` · `localStorage` · `GitHub Pages`
-
----
-
-<div align="center">
-
-*Small tools, real problems, your device.*
-
-</div>
+- 🌐 Website: [cwrk43.github.io](https://cwrk43.github.io/)
+- 💬 Issues and ideas: open an issue on the relevant repository.
 
 ---
 
 <div dir="rtl" lang="fa">
 
-## سلام، من کوروشم 👋
+## کوروش (CWRK43)
 
-### ابزارهای کوچک و دقیقی می‌سازم که یک مسئلهٔ واقعی را خوب حل می‌کنند.
+### ابزارساز — ابزارهای کوچک، دقیق و خصوصی که یک مسئلهٔ واقعی را خوب حل می‌کنند.
 
-آفلاین‌محور · حریم‌خصوصی‌محترم · قابل نصب روی موبایل و دسکتاپ
+**[🌐 وبسایت رسمی و آموزش سادهٔ همهٔ ابزارها](https://cwrk43.github.io/)**
 
-هر شش ابزار دوزبانه‌اند: **فارسی / English** با پشتیبانی کامل راست‌چین. بدون حساب کاربری، بدون ردیابی و بدون سرور من.
+ابزارهای متمرکز برای مسئله‌های روزمره می‌سازم: حریم خصوصی سند، قیمت خرید،
+تاریخ انقضای مغازه، زمان‌بندی دارو، متن خراب، تحقیق منابع عمومی و راز
+لو رفته. شش ابزار وب‌اپ قابل نصب‌اند و روی دستگاه خودتان اجرا می‌شوند؛
+یکی ابزار بومی Rust است. بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ و هر
+ابزار محدودیت‌هایش را صادقانه می‌گوید.
 
-| ابزار | کارش چیست؟ |
-| --- | --- |
-| 🛡️ **[DocShield](https://github.com/CWRK43/docshield)** | پوشاندن برگشت‌ناپذیر بخش‌های حساس تصویر سند، حذف متادیتا و فشرده‌سازی دقیق زیر سقف حجم دلخواه |
-| 🏷️ **[PriceMemory](https://github.com/CWRK43/pricememory)** | حافظهٔ قیمت خریدها، مقایسهٔ قیمت واحد، هشدار کوچک‌شدن بسته و تورم سبد شخصی |
-| 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | صف انقضای FEFO برای مغازه‌های کوچک، ارزش در معرض ضایعات و برچسب قابل چاپ |
-| 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | زمان‌بندی داروی خانواده با حالت بیمار درشت‌خط، شمارش موجودی و گزارش قابل چاپ پزشک |
-| 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | تعمیر متن راست‌چین خراب، تایپ با صفحه‌کلید اشتباه و فینگلیش، با نمای diff |
-| 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | گراف پرونده تحقیق، خزانه شواهد هش‌دار، امتیاز اطمینان شفاف و pivot قانونی منابع عمومی |
-| 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | اسکنر محلی سریع راز با Rust: کلید API و توکن و اعتبارنامه در فایل و ریپو، خروجی ماسک‌شده و آماده CI |
+| ابزار | کارش چیست؟ | امتحان کنید |
+| --- | --- | --- |
+| 🛡️ **[DocShield](https://github.com/CWRK43/docshield)** | پوشاندن برگشت‌ناپذیر بخش‌های حساس تصویر سند، حذف متادیتا و فشرده‌سازی دقیق زیر سقف حجم | [باز کردن](https://cwrk43.github.io/docshield/) |
+| 🏷️ **[PriceMemory](https://github.com/CWRK43/pricememory)** | حافظهٔ قیمت خریدها، مقایسهٔ قیمت واحد، هشدار کوچک‌شدن بسته و تورم سبد شخصی | [باز کردن](https://cwrk43.github.io/pricememory/) |
+| 📅 **[ExpiryGuard](https://github.com/CWRK43/expiryguard)** | صف انقضای FEFO برای مغازه‌های کوچک، ارزش در معرض ضایعات و برچسب قابل چاپ | [باز کردن](https://cwrk43.github.io/expiryguard/) |
+| 💊 **[DoseMate](https://github.com/CWRK43/dosemate)** | زمان‌بندی داروی خانواده، حالت بیمار درشت‌خط، شمارش موجودی و گزارش قابل چاپ پزشک | [باز کردن](https://cwrk43.github.io/dosemate/) |
+| 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | تعمیر متن راست‌چین خراب، تایپ با صفحه‌کلید اشتباه و فینگلیش، با نمای diff | [باز کردن](https://cwrk43.github.io/textmend/) |
+| 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | گراف پروندهٔ تحقیق، خزانهٔ شواهد هش‌دار، امتیاز اطمینان شفاف و pivot قانونی منابع عمومی | [باز کردن](https://cwrk43.github.io/osint-workbench/) |
+| 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | اسکنر محلی سریع راز با Rust؛ خروجی ماسک‌شده و آمادهٔ CI | [دانلود](https://github.com/CWRK43/secretscan/releases) |
+| 🌐 **[وبسایت ابزارها](https://github.com/CWRK43/CWRK43.github.io)** | خانهٔ رسمی همهٔ ابزارها با آموزش سادهٔ فارسی و انگلیسی | [مشاهده](https://cwrk43.github.io/) |
+
+**مهارت‌ها:** Rust، جاوااسکریپت، وب‌اپ قابل نصب، ابزار OSINT و امنیت،
+دوزبانهٔ فارسی/انگلیسی با راست‌چین واقعی و طراحی آفلاین‌محور.
 
 - **یک مسئله، حل درست.** بدون اپ‌های شلوغ همه‌کاره.
-- **آفلاین‌محور.** داده روی دستگاه خودتان می‌ماند.
-- **محدودیت صادقانه.** هر ابزار می‌گوید چه کاری را انجام نمی‌دهد.
-- **بدون الگوی فریبنده.** بدون حساب، تبلیغ و ردیابی.
+- **محلی‌محور.** داده روی دستگاه خودتان می‌ماند.
+- **تست و بازرسی.** پیش از انتشار، تست منطق و بازرسی صادقانهٔ نقص‌ها.
+- **محدودیت صادقانه و بدون الگوی فریبنده.**
 
-*ابزارهای کوچک، مسئله‌های واقعی، دستگاه خودتان.*
+**تماس:** [وبسایت](https://cwrk43.github.io/) — برای مسئله یا ایده، در ریپوی همان ابزار Issue باز کنید.
 
 </div>
