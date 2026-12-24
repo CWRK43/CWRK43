@@ -16,8 +16,9 @@ Local-first · Privacy-respecting · Bilingual English / فارسی · Tested be
 
 I build focused tools for everyday problems: document privacy, household prices,
 shop expiry dates, medication schedules, broken text, open-source investigation,
-and leaked secrets. Six are installable web apps that run on your device; one is
-a native Rust command-line tool. No accounts, no ads, no tracking — and every
+leaked secrets and suspicious links. Seven are installable web apps that run
+on your device; SecretScan is a native Rust command-line tool and SecretScan
+Studio and LinkLens also ship as graphical Rust/Tauri desktop programs. No accounts, no ads, no tracking — and every
 tool states its limits honestly.
 
 👉 **Start here:** [cwrk43.github.io](https://cwrk43.github.io/) — pick a tool by
@@ -34,11 +35,13 @@ the problem you have, open it, or read its step-by-step guide in English or Pers
 | 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | Repair broken RTL text, wrong-keyboard typing and Finglish, with a diff view | [Open](https://cwrk43.github.io/textmend/) |
 | 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | Investigation case graph, hashed evidence vault, transparent confidence scoring, lawful public-source pivots | [Open](https://cwrk43.github.io/osint-workbench/) |
 | 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | Fast local secret scanner in Rust — API keys, tokens, credentials; masked output, JSON, CI-ready | [Download](https://github.com/CWRK43/secretscan/releases) |
+| 🖥️ **[SecretScan Studio](https://github.com/CWRK43/secretscan-studio)** | Graphical Rust/Tauri secret scanner — drag a folder in, masked findings by severity, safe cleaning | [Download](https://github.com/CWRK43/secretscan-studio/releases) |
+| 🔗 **[LinkLens](https://github.com/CWRK43/linklens)** | Offline suspicious-link analyzer — phishing score with transparent reasons, web + desktop | [Open](https://cwrk43.github.io/linklens/) |
 | 🌐 **[CWRK43 Tools website](https://github.com/CWRK43/CWRK43.github.io)** | Official home of all tools with plain-language guides in English and Persian | [Visit](https://cwrk43.github.io/) |
 
 ## Skills
 
-`Rust` · `JavaScript` · `Progressive Web Apps` · `Service Workers` ·
+`Rust` · `Tauri` · `JavaScript` · `Progressive Web Apps` · `Service Workers` ·
 `OSINT tooling` · `Security tooling` · `Bilingual EN/FA with real RTL` ·
 `GitHub Actions` · `Offline-first design`
 
@@ -67,8 +70,9 @@ the problem you have, open it, or read its step-by-step guide in English or Pers
 
 ابزارهای متمرکز برای مسئله‌های روزمره می‌سازم: حریم خصوصی سند، قیمت خرید،
 تاریخ انقضای مغازه، زمان‌بندی دارو، متن خراب، تحقیق منابع عمومی و راز
-لو رفته. شش ابزار وب‌اپ قابل نصب‌اند و روی دستگاه خودتان اجرا می‌شوند؛
-یکی ابزار بومی Rust است. بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ و هر
+لو رفته و لینک مشکوک. هفت ابزار وب‌اپ قابل نصب‌اند و روی دستگاه خودتان
+اجرا می‌شوند؛ SecretScan ابزار بومی خط فرمان Rust است و SecretScan Studio و
+LinkLens نسخه‌ی گرافیکی Rust/Tauri رایانه هم دارند. بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ و هر
 ابزار محدودیت‌هایش را صادقانه می‌گوید.
 
 | ابزار | کارش چیست؟ | امتحان کنید |
@@ -80,6 +84,8 @@ the problem you have, open it, or read its step-by-step guide in English or Pers
 | 🔧 **[TextMend](https://github.com/CWRK43/textmend)** | تعمیر متن راست‌چین خراب، تایپ با صفحه‌کلید اشتباه و فینگلیش، با نمای diff | [باز کردن](https://cwrk43.github.io/textmend/) |
 | 🔎 **[OSINT Workbench](https://github.com/CWRK43/osint-workbench)** | گراف پروندهٔ تحقیق، خزانهٔ شواهد هش‌دار، امتیاز اطمینان شفاف و pivot قانونی منابع عمومی | [باز کردن](https://cwrk43.github.io/osint-workbench/) |
 | 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | اسکنر محلی سریع راز با Rust؛ خروجی ماسک‌شده و آمادهٔ CI | [دانلود](https://github.com/CWRK43/secretscan/releases) |
+| 🖥️ **[SecretScan Studio](https://github.com/CWRK43/secretscan-studio)** | اسکنر گرافیکی راز با Rust/Tauri؛ کشیدن پوشه، یافتهٔ ماسک‌شده بر اساس شدت و پاک‌سازی امن | [دانلود](https://github.com/CWRK43/secretscan-studio/releases) |
+| 🔗 **[LinkLens](https://github.com/CWRK43/linklens)** | تحلیل‌گر آفلاین لینک مشکوک؛ امتیاز فیشینگ با دلیل شفاف، وب و رایانه | [باز کردن](https://cwrk43.github.io/linklens/) |
 | 🌐 **[وبسایت ابزارها](https://github.com/CWRK43/CWRK43.github.io)** | خانهٔ رسمی همهٔ ابزارها با آموزش سادهٔ فارسی و انگلیسی | [مشاهده](https://cwrk43.github.io/) |
 
 **مهارت‌ها:** Rust، جاوااسکریپت، وب‌اپ قابل نصب، ابزار OSINT و امنیت،
