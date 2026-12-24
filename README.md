@@ -16,9 +16,10 @@ Local-first · Privacy-respecting · Bilingual English / فارسی · Tested be
 
 I build focused tools for everyday problems: document privacy, household prices,
 shop expiry dates, medication schedules, broken text, open-source investigation,
-leaked secrets and suspicious links. Seven are installable web apps that run
-on your device; SecretScan is a native Rust command-line tool and SecretScan
-Studio and LinkLens also ship as graphical Rust/Tauri desktop programs. No accounts, no ads, no tracking — and every
+leaked secrets, suspicious links, password-locked files and chess. Eleven tools
+in all: nine are installable web apps that run on your device; SecretScan is a
+native Rust command-line tool and SecretScan Studio, LinkLens, FileVault and
+Chess Engine also ship as graphical Rust/Tauri desktop programs. No accounts, no ads, no tracking — and every
 tool states its limits honestly.
 
 👉 **Start here:** [cwrk43.github.io](https://cwrk43.github.io/) — pick a tool by
@@ -37,12 +38,14 @@ the problem you have, open it, or read its step-by-step guide in English or Pers
 | 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | Fast local secret scanner in Rust — API keys, tokens, credentials; masked output, JSON, CI-ready | [Download](https://github.com/CWRK43/secretscan/releases) |
 | 🖥️ **[SecretScan Studio](https://github.com/CWRK43/secretscan-studio)** | Graphical Rust/Tauri secret scanner — drag a folder in, masked findings by severity, safe cleaning | [Download](https://github.com/CWRK43/secretscan-studio/releases) |
 | 🔗 **[LinkLens](https://github.com/CWRK43/linklens)** | Offline suspicious-link analyzer — phishing score with transparent reasons, web + desktop | [Open](https://cwrk43.github.io/linklens/) |
+| 🔒 **[FileVault](https://github.com/CWRK43/filevault)** | Local file vault — password-encrypt any file on your device, no account, no cloud; web + desktop | [Open](https://cwrk43.github.io/filevault/) |
+| ♟️ **[Chess Engine](https://github.com/CWRK43/chess-engine)** | Rust UCI chess engine with graphical board — five levels, evaluation bar, PGN import/export; web + desktop | [Open](https://cwrk43.github.io/chess-engine/) |
 | 🌐 **[CWRK43 Tools website](https://github.com/CWRK43/CWRK43.github.io)** | Official home of all tools with plain-language guides in English and Persian | [Visit](https://cwrk43.github.io/) |
 
 ## Skills
 
 `Rust` · `Tauri` · `JavaScript` · `Progressive Web Apps` · `Service Workers` ·
-`OSINT tooling` · `Security tooling` · `Bilingual EN/FA with real RTL` ·
+`OSINT tooling` · `Security tooling` · `Applied cryptography` · `Chess engines (UCI)` · `Bilingual EN/FA with real RTL` ·
 `GitHub Actions` · `Offline-first design`
 
 ## How I build
@@ -69,10 +72,11 @@ the problem you have, open it, or read its step-by-step guide in English or Pers
 **[🌐 وبسایت رسمی و آموزش سادهٔ همهٔ ابزارها](https://cwrk43.github.io/)**
 
 ابزارهای متمرکز برای مسئله‌های روزمره می‌سازم: حریم خصوصی سند، قیمت خرید،
-تاریخ انقضای مغازه، زمان‌بندی دارو، متن خراب، تحقیق منابع عمومی و راز
-لو رفته و لینک مشکوک. هفت ابزار وب‌اپ قابل نصب‌اند و روی دستگاه خودتان
-اجرا می‌شوند؛ SecretScan ابزار بومی خط فرمان Rust است و SecretScan Studio و
-LinkLens نسخه‌ی گرافیکی Rust/Tauri رایانه هم دارند. بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ و هر
+تاریخ انقضای مغازه، زمان‌بندی دارو، متن خراب، تحقیق منابع عمومی، راز
+لو رفته، لینک مشکوک، فایل قفل‌شده با رمز و شطرنج. در مجموع یازده ابزار:
+نه ابزار وب‌اپ قابل نصب‌اند و روی دستگاه خودتان اجرا می‌شوند؛ SecretScan
+ابزار بومی خط فرمان Rust است و SecretScan Studio و LinkLens و FileVault و
+Chess Engine نسخه‌ی گرافیکی Rust/Tauri رایانه هم دارند. بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ و هر
 ابزار محدودیت‌هایش را صادقانه می‌گوید.
 
 | ابزار | کارش چیست؟ | امتحان کنید |
@@ -86,9 +90,11 @@ LinkLens نسخه‌ی گرافیکی Rust/Tauri رایانه هم دارند. �
 | 🦀 **[SecretScan](https://github.com/CWRK43/secretscan)** | اسکنر محلی سریع راز با Rust؛ خروجی ماسک‌شده و آمادهٔ CI | [دانلود](https://github.com/CWRK43/secretscan/releases) |
 | 🖥️ **[SecretScan Studio](https://github.com/CWRK43/secretscan-studio)** | اسکنر گرافیکی راز با Rust/Tauri؛ کشیدن پوشه، یافتهٔ ماسک‌شده بر اساس شدت و پاک‌سازی امن | [دانلود](https://github.com/CWRK43/secretscan-studio/releases) |
 | 🔗 **[LinkLens](https://github.com/CWRK43/linklens)** | تحلیل‌گر آفلاین لینک مشکوک؛ امتیاز فیشینگ با دلیل شفاف، وب و رایانه | [باز کردن](https://cwrk43.github.io/linklens/) |
+| 🔒 **[FileVault](https://github.com/CWRK43/filevault)** | گاوصندوق محلی فایل؛ رمزگذاری فایل با رمز روی دستگاه خودتان، بدون حساب و بدون ابر؛ وب و رایانه | [باز کردن](https://cwrk43.github.io/filevault/) |
+| ♟️ **[Chess Engine](https://github.com/CWRK43/chess-engine)** | موتور شطرنج Rust با پروتکل UCI و صفحهٔ گرافیکی؛ پنج سطح، نوار ارزیابی و ورود و خروج PGN؛ وب و رایانه | [باز کردن](https://cwrk43.github.io/chess-engine/) |
 | 🌐 **[وبسایت ابزارها](https://github.com/CWRK43/CWRK43.github.io)** | خانهٔ رسمی همهٔ ابزارها با آموزش سادهٔ فارسی و انگلیسی | [مشاهده](https://cwrk43.github.io/) |
 
-**مهارت‌ها:** Rust، جاوااسکریپت، وب‌اپ قابل نصب، ابزار OSINT و امنیت،
+**مهارت‌ها:** Rust، جاوااسکریپت، وب‌اپ قابل نصب، ابزار OSINT و امنیت، رمزنگاری کاربردی و موتور شطرنج (UCI)،
 دوزبانهٔ فارسی/انگلیسی با راست‌چین واقعی و طراحی آفلاین‌محور.
 
 - **یک مسئله، حل درست.** بدون اپ‌های شلوغ همه‌کاره.
