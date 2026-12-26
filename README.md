@@ -50,7 +50,7 @@ the problem you have, open it, or read its step-by-step guide in English or Pers
 | 🌐 **[CWRK43 Tools website](https://github.com/CWRK43/CWRK43.github.io)** | Web | Official home of all tools with plain-language guides in English and Persian | [Visit](https://cwrk43.github.io/) |
 
 > **Web** = installable PWA, works offline in the browser · **Desktop** = graphical
-> Rust/Tauri program for Windows, Mac and Linux · **CLI** = native Rust command-line binary.
+> Rust/Tauri program for Windows, macOS (Apple Silicon) and Linux (desktop installers; Chess Engine currently has no Intel Mac installer, but does have an Intel Mac UCI binary) · **CLI** = native Rust command-line binary.
 
 ## Skills
 
@@ -122,7 +122,7 @@ Chess Engine نسخه‌ی گرافیکی Rust/Tauri رایانه هم دارن�
 | 🌐 **[وبسایت ابزارها](https://github.com/CWRK43/CWRK43.github.io)** | وب | خانهٔ رسمی همهٔ ابزارها با آموزش سادهٔ فارسی و انگلیسی | [مشاهده](https://cwrk43.github.io/) |
 
 > **وب** = وب‌اپ قابل نصب که آفلاین در مرورگر کار می‌کند · **رایانه** = برنامهٔ گرافیکی
-> Rust/Tauri برای ویندوز، مک و لینوکس · **خط فرمان** = باینری بومی Rust.
+> Rust/Tauri برای Windows و macOS (Apple Silicon) و Linux (نصب‌کننده‌های دسکتاپ؛ Chess Engine فعلاً نصب‌کنندهٔ مک اینتل ندارد، اما باینری UCI مک اینتل دارد) · **خط فرمان** = باینری بومی Rust.
 
 **مهارت‌ها:** Rust، جاوااسکریپت، وب‌اپ قابل نصب، ابزار OSINT و امنیت، رمزنگاری کاربردی و موتور شطرنج (UCI)،
 دوزبانهٔ فارسی/انگلیسی با راست‌چین واقعی و طراحی آفلاین‌محور.
